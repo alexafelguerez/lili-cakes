@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & order | Lili Cakes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <input type="checkbox" name="" id="toggler">
+    <label for="toggler" class="fas fa-bars"></label>
+    <a href="index.html" class="logo">Lili Cakes<span>.</span></a>
+    <nav class="navbar">
+        <a href="index.html" class="tab-home">Home</a>
+        <a href="about.html" class="tab-about">About</a>
+        <a href="made-to-order.html" class="tab-order">Made to order</a>
+        <a href="wedding-cakes.html" class="tab-wedding">Wedding cakes</a>
+        <a href="contact.html" class="tab-contact">Contact</a>
+    </nav>
+    <div class="icons">
+        <span class="fas fa-heart" aria-hidden="true" style="font-size: 2.5rem; margin-left: 1.5rem; cursor: default;"></span>
+        <span class="fas fa-shopping-cart" aria-hidden="true" style="font-size: 2.5rem; margin-left: 1.5rem; cursor: default;"></span>
+    </div>
+</header>
+
+<section class="contact" id="contact" style="padding-top: 10rem;">
+    <h1 class="heading"> Contact <span> & order </span> </h1>
+
+    <div class="row">
+        <form action="https://formspree.io/f/xkjrlgyb" method="POST">
+            <label for="cake-select" style="display:block;font-size:1.5rem;font-weight:600;margin-top:0.6rem;">Select cake</label>
+            <select id="cake-select" name="cake_selection" class="box"></select>
+
+            <label for="size-select" style="display:block;font-size:1.5rem;font-weight:600;margin-top:0.6rem;">Size / option</label>
+            <select id="size-select" name="size_option" class="box"></select>
+
+            <div id="bag-summary-box" style="display:none;margin:1rem 0;padding:1.2rem;background:#f6f4f4;border-radius:0.8rem;font-size:1.45rem;line-height:1.5;"></div>
+
+            <input type="text" name="customer_name" placeholder="Your name" class="box" required>
+            <input type="text" name="customer_contact" placeholder="Phone or email" class="box" required>
+            <input type="date" name="event_date" class="box">
+            <textarea name="custom_notes" placeholder="Custom cake specifications, filling, colors, or dedication..." class="box" rows="4"></textarea>
+            <input type="hidden" id="order-summary" name="order_details">
+
+            <div style="margin:1rem 0;font-size:1.8rem;font-weight:700;">
+                Estimated total: <span id="total-price" style="color:#4b7d9e;">$0 MX</span>
+            </div>
+
+            <button type="submit" class="btn">Send order</button>
+        </form>
+
+        <div class="image">
+            <img src="images/custom/custom_cake_ilustration.jpeg" alt="Custom Cake Illustration" style="width:100%;border-radius:1.2rem;box-shadow:0 0.8rem 2rem rgba(0,0,0,0.12);max-height:48rem;object-fit:cover;">
+        </div>
+    </div>
+</section>
+
+<section class="footer">
+    <div class="box-container">
+        <div class="box">
+            <h3>Quick links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="made-to-order.html">Made to order</a>
+            <a href="wedding-cakes.html">Wedding cakes</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="box">
+            <h3>Categories</h3>
+            <a href="made-to-order.html">Signature & cheesecakes</a>
+            <a href="made-to-order.html">Birthday cakes</a>
+            <a href="wedding-cakes.html">Tiered wedding cakes</a>
+        </div>
+        <div class="box">
+            <h3>Order info</h3>
+            <a href="contact.html">Custom quotes</a>
+            <a href="wedding-cakes.html">Setup & stand rental</a>
+            <a href="contact.html">Pickup & delivery</a>
+        </div>
+        <div class="box">
+            <h3>Contact info</h3>
+            <p class="footer-contact-a">867 735 0448</p>
+            <p class="footer-contact-b">orders@lilicakes.com</p>
+            <p class="footer-contact-c">Guanajuato 5230, Nuevo Laredo, Tamaulipas, 88195</p>
+        </div>
+    </div>
+    <div class="credit"> Created for <span> Lili Cakes </span> | All rights reserved </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
